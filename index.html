@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Магазин</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Интернет-магазин</h1>
+    <a href="cart.html" class="cart-link">🛒 Корзина</a>
+</header>
+
+<div class="shop">
+
+    <div class="product">
+        <img src="https://via.placeholder.com/300x200" alt="Товар 1">
+        <h2>Товар 1</h2>
+        <p class="price">2190 ₽</p>
+
+        <select id="size1">
+            <option value="">Размер</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+        </select>
+
+        <button onclick="addToCart(1)">Добавить</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/300x200" alt="Товар 2">
+        <h2>Товар 2</h2>
+        <p class="price">2590 ₽</p>
+
+        <select id="size2">
+            <option value="">Размер</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+        </select>
+
+        <button onclick="addToCart(2)">Добавить</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
